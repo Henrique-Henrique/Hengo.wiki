@@ -122,5 +122,13 @@ Search for "go to"
 ![image](https://github.com/user-attachments/assets/38544207-9df8-4b8f-b5fc-e4b919179968)
 
 
+## Shortcuts
+
+<kbd>Shift</kbd> + <kbd>S</kbd> -> Create State
+
+<kbd>Shift</kbd> + <kbd>C</kbd> -> Create Comment
+
+<kbd>Shift</kbd> + <kbd>F</kbd> -> Delete State or CNode
+
 
 
